@@ -1,4 +1,4 @@
-# shared-cloud-space-for-course-materials
+
 # Cloud Course Materials Hub
 
 A simple cloud-based idea: one shared online space where students find all their course materials in one place.
