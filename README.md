@@ -15,7 +15,7 @@ _To be added._
 
 ## Target Users
 
-_To be added._
+University students, instructors, and teaching assistants.
 
 ## Benefits
 
