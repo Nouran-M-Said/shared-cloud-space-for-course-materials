@@ -26,3 +26,6 @@ University students, instructors, and teaching assistants.
 - Centralized access to lectures, slides, and study materials in one cloud space.
 - Anytime, anywhere availability across devices without relying on scattered chats or files.
 - Faster collaboration and easier material updates between instructors, TAs, and students.
+
+## Reflection
+Working on **Cloud Course Materials Hub** helped our team practice collaborative Git and GitHub workflows using feature branches, pull requests, review comments, and issue tracking. Coordinating updates across `README.md` and `team-contributions.md` kept our documentation clear, structured, and easy to merge.
