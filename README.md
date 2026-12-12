@@ -23,4 +23,6 @@ University students, instructors, and teaching assistants.
 
 ## Benefits
 
-_To be added._
+- Centralized access to lectures, slides, and study materials in one cloud space.
+- Anytime, anywhere availability across devices without relying on scattered chats or files.
+- Faster collaboration and easier material updates between instructors, TAs, and students.
