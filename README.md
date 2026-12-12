@@ -7,6 +7,7 @@ A simple cloud-based idea: one shared online space where students find all their
 ## Problem
 
 Course materials such as lecture slides, lab sheets and past exams are shared in many different ways: WhatsApp groups, email, USB drives and several platforms. Students often miss files, receive outdated versions or cannot find a document when they need it. Instructors also waste time re-sending the same files.
+This problem becomes even more confusing during exam periods and assignment deadlines, when students need quick access to the correct materials.
 
 ## Proposed Idea
 
